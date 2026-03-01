@@ -1,0 +1,8 @@
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/QueueConsumer.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/MapReader.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/OptimisticLockIncrement.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/PessimisticLockIncrement.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/MapCleaner.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/MapWriter.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/NoLockIncrement.java
+/home/dimasionak/Downloads/lab1/map-client/src/main/java/ua/dimasionak/hazelcast/QueueProducer.java
